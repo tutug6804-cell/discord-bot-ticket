@@ -1,0 +1,20 @@
+{
+  "name": "discord-bot-ticket",
+  "version": "1.0.0",
+  "description": "Um bot de ticket lindo e funcional para Discord 🎫✨",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": ["discord", "bot", "ticket", "support"],
+  "author": "tutug6804-cell",
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.14.0",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
